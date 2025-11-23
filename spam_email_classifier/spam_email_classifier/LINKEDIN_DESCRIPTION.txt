@@ -1,0 +1,13 @@
+Title: Spam Email Classifier (Beginner ML Project)
+
+Short summary (1–2 lines):
+Built a Spam Email Classifier using TF-IDF vectorization and Logistic Regression. Demonstrates end-to-end ML workflow: data preparation, feature engineering, training, evaluation, and model export for inference.
+
+Key skills:
+- Python, pandas, scikit-learn
+- TF-IDF feature extraction
+- Model evaluation & saving (joblib)
+- Reproducible scripts & README
+
+Copy for LinkedIn Project section:
+Built a Spam Email Classifier using TF-IDF and Logistic Regression. Implemented data preprocessing, feature extraction, model training and evaluation. Saved model artifacts and provided scripts for inference. Stack: Python, scikit-learn, pandas, joblib.
